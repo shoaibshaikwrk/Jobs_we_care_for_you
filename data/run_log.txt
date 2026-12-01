@@ -744,3 +744,8 @@
 [2026-11-29 21:08:53 UTC] Regenerated checklist page at /home/runner/work/Jobs_we_care_for_you/Jobs_we_care_for_you/docs/index.html (3014 total jobs)
 [2026-11-29 21:08:53 UTC] Run complete.
 
+[2026-12-01 03:30:15 UTC] Starting job check run...
+[2026-12-01 03:31:36 UTC] Added 28 new job(s) to /home/runner/work/Jobs_we_care_for_you/Jobs_we_care_for_you/data/jobs_found.csv
+[2026-12-01 03:31:38 UTC] Regenerated checklist page at /home/runner/work/Jobs_we_care_for_you/Jobs_we_care_for_you/docs/index.html (3042 total jobs)
+[2026-12-01 03:31:38 UTC] Run complete.
+
